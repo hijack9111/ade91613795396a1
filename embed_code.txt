@@ -1,0 +1,8 @@
+Video URL:
+https://hijack9111.github.io/player/?list=https://raw.githubusercontent.com/hijack9111/ade91613795396a1/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hijack9111.github.io/player/?list=https://raw.githubusercontent.com/hijack9111/ade91613795396a1/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/QjtJ196F/Toonworld4all-Oggy-and-the-Cockroaches-S01-E05-1080p-HEVC-10bit-WEB-DL-Dual-Audio-CN-Dub-thumbnai.jpg
